@@ -2,10 +2,12 @@
 
 set -euo pipefail
 
+# CONTAINER_ENGINE=podman-rootless
+CONTAINER_ENGINE=docker
+ROS_DISTRO=jazzy
 IMAGE_NAME=ros2-irs-roberto
 # CONTAINER_NAME=${CONTAINER_NAME:-$IMAGE_NAME}
-# BASIC_DEV_CONTAINER_PATH='container/basic-dev-container'
-# INFO="custom-info\n"
+# ROS2_BASIC_CONTAINER_PATH='container/ros2-basic-container'
 # DEVICES=("/dev/video0" "/dev/video1")
 
 source container/ros2-basic-container/rosws

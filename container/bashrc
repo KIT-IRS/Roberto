@@ -4,6 +4,23 @@ alias rosbuild='colcon build --symlink-install'
 alias rossetup='cd /root/ws/ && source install/local_setup.bash'
 alias rosclean='rm -r build/ install/ log/'
 
+# Colored output in ROS logs
 export RCUTILS_COLORIZED_OUTPUT=1
 
-PS1='\[\e[32m\]ros2\[\e[0m\]:\[\e[34m\]\w\[\e[0m\]$ '
+RED='\033[0;31m'
+YELLOW='\033[1;33m'
+GREEN='\033[0;32m'
+BLUE='\033[0;34m'
+NC='\033[0m'
+
+BOLD=$(tput bold)
+NB=$(tput sgr0)
+
+PS1="${GREEN}ros2${NC}:${BLUE}\w${NC}$ "
+
+printf "
+${GREEN}${BOLD}ROS2 DEV CONTAINER${NB}${NC}
+${BOLD}rosbuild${NB} - Build all packages
+${BOLD}rossetup${NB} - Source ROS local setup variable
+${BOLD}rosclean${NB} - Delete build, install and log
+"
