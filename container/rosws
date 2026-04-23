@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+IMAGE_NAME=ros2-irs-roberto
+# CONTAINER_NAME=${CONTAINER_NAME:-$IMAGE_NAME}
+# BASIC_DEV_CONTAINER_PATH='container/basic-dev-container'
+# INFO="custom-info\n"
+# DEVICES=("/dev/video0" "/dev/video1")
+
+source container/ros2-basic-container/rosws

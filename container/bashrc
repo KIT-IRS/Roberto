@@ -1,0 +1,9 @@
+source /opt/ros/jazzy/setup.bash
+
+alias rosbuild='colcon build --symlink-install'
+alias rossetup='cd /root/ws/ && source install/local_setup.bash'
+alias rosclean='rm -r build/ install/ log/'
+
+export RCUTILS_COLORIZED_OUTPUT=1
+
+PS1='\[\e[32m\]ros2\[\e[0m\]:\[\e[34m\]\w\[\e[0m\]$ '
