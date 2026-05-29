@@ -3,7 +3,7 @@
 	url = https://codeberg.org/mfbehrens/ros2-basic-container.git
 [submodule "src/roberto_description"]
 	path = src/roberto_description
-	url = git@gitlab.kit.robertosa/cprob/softrobot/roberto_description.git
+	url = git@gitlab.kit.edu:kit/irs/vsa/cprob/softrobot/roberto_description.git
 [submodule "src/roberto_hardware_interface"]
 	path = src/roberto_hardware_interface
 	url = git@gitlab.kit.edu:kit/irs/vsa/cprob/softrobot/roberto_hardware_interface.git
