@@ -2,10 +2,10 @@
 
 *ROs Based tEndon dRiven sofT rObot*
 
-<p float="left">
-    <img src="doc/roberto.jpg" width="50%" />
-    <img src="doc/roberto_rviz.png" width="50%" />
-</p>
+| Photo of ROBERTO | ROBERTO in RVIZ |
+| ------ | ------ |
+| ![photo of roberto](doc/roberto.jpg) | ![roberto in rviz](doc/roberto_rviz.png) |
+
 
 ## Requirements
 
