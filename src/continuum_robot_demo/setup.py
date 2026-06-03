@@ -1,6 +1,6 @@
 from setuptools import find_packages, setup
 
-package_name = "softrobot_demo"
+package_name = "continuum_robot_demo"
 
 setup(
     name=package_name,

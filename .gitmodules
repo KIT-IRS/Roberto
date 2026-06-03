@@ -3,16 +3,16 @@
 	url = https://codeberg.org/mfbehrens/ros2-basic-container.git
 [submodule "src/roberto_description"]
 	path = src/roberto_description
-	url = git@gitlab.kit.edu:kit/irs/vsa/cprob/softrobot/roberto_description.git
-[submodule "src/roberto_hardware_interface"]
-	path = src/roberto_hardware_interface
-	url = git@gitlab.kit.edu:kit/irs/vsa/cprob/softrobot/roberto_hardware_interface.git
-[submodule "src/softrobot_controllers"]
-	path = src/softrobot_controllers
-	url = git@gitlab.kit.edu:kit/irs/vsa/cprob/softrobot/softrobot_controllers.git
-[submodule "src/softrobot_state_publisher"]
-	path = src/softrobot_state_publisher
-	url = git@gitlab.kit.edu:kit/irs/vsa/cprob/softrobot/softrobot_state_publisher.git
-[submodule "src/softrobot_msgs"]
-	path = src/softrobot_msgs
-	url = git@gitlab.kit.edu:kit/irs/vsa/cprob/softrobot/softrobot_msgs.git
+	url = https://github.com/KIT-IRS/roberto_description.git
+[submodule "src/roberto_driver"]
+	path = src/roberto_driver
+	url = https://github.com/KIT-IRS/roberto_driver.git
+[submodule "src/continuum_robot_controllers"]
+	path = src/continuum_robot_controllers
+	url = https://github.com/KIT-IRS/continuum_robot_controllers.git
+[submodule "src/continuum_robot_state_publisher"]
+	path = src/continuum_robot_state_publisher
+	url = https://github.com/KIT-IRS/continuum_robot_state_publisher.git
+[submodule "src/continuum_robot_msgs"]
+	path = src/continuum_robot_msgs
+	url = https://github.com/KIT-IRS/continuum_robot_msgs.git

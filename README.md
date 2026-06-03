@@ -48,7 +48,7 @@ rossetup  # alias for `source ./install/local_setup.bash`
 ros2 launch roberto_description display.launch.py
 
 # in a second container terminal
-ros2 run softrobot_demo cos_joint_broadcaster
+ros2 run continuum_robot_demo cos_joint_broadcaster
 ```
 
 ### ROS2 Control usage
@@ -62,7 +62,7 @@ To use a forward command controller run the following commands:
 ros2 launch roberto_hardware_interface forward_controller.launch.py
 
 # in a second terminal
-ros2 run softrobot_demo forward_controller_demo
+ros2 run continuum_robot_demo forward_controller_demo
 ```
 
 To use the `softjoint_trajectory_controller`:
@@ -71,5 +71,5 @@ To use the `softjoint_trajectory_controller`:
 ros2 launch roberto_hardware_interface softjtc.launch.py
 
 # in a second terminal
-ros2 run softrobot_demo softjtc_demo
+ros2 run continuum_robot_demo softjtc_demo
 ```
