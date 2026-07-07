@@ -11,6 +11,7 @@ tmux
 neovim
 vim
 wget
+iputils-ping
 
 python3-pip
 
@@ -23,3 +24,4 @@ ros-jazzy-ros2-controllers
 # Dependencies
 python3-pygame
 libudev-dev
+libmodbus-dev
