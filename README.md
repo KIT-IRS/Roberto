@@ -59,7 +59,7 @@ ros2 run continuum_robot_demo cos_joint_broadcaster
 To use a forward command controller run the following commands:
 
 ```shell
-ros2 launch roberto_hardware_interface forward_controller.launch.py
+ros2 launch roberto_driver forward_controller.launch.py
 
 # in a second terminal
 ros2 run continuum_robot_demo forward_controller_demo
@@ -68,7 +68,7 @@ ros2 run continuum_robot_demo forward_controller_demo
 To use the `softjoint_trajectory_controller`:
 
 ```shell
-ros2 launch roberto_hardware_interface softjtc.launch.py
+ros2 launch roberto_driver softjtc.launch.py
 
 # in a second terminal
 ros2 run continuum_robot_demo softjtc_demo

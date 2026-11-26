@@ -1,12 +1,15 @@
-#!/usr/bin/env bash
+#!/bin/sh
 
-set -euo pipefail
+set -eu
 
 # CONTAINER_ENGINE=podman-rootless
 ROS_DISTRO=jazzy
 IMAGE_NAME=ros2-irs-roberto
 # CONTAINER_NAME=${CONTAINER_NAME:-$IMAGE_NAME}
 # ROS2_BASIC_CONTAINER_PATH='container/ros2-basic-container'
-# DEVICES=("/dev/video0" "/dev/video1")
 
-source container/ros2-basic-container/rosws
+# DEVICES='/dev/video0 /dev/video1'
+# CAP_ADD='CAP_NET_RAW CAP_NET_ADMIN'
+# CONTAINER_ENV='FOO=bar BAZ=quux'
+
+. container/ros2-basic-container/rosws

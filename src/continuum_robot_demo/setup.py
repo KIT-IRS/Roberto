@@ -19,10 +19,10 @@ setup(
     tests_require=["pytest"],
     entry_points={
         "console_scripts": [
-            "cos_joint_broadcaster = softrobot_demo.cos_joint_broadcaster:main",
-            "forward_controller_demo = softrobot_demo.forward_controller_demo:main",
-            "softjtc_demo = softrobot_demo.softjtc_demo:main",
-            "gamepad_controller = softrobot_demo.gamepad_controller:main",
+            "cos_joint_broadcaster = continuum_robot_demo.cos_joint_broadcaster:main",
+            "forward_controller_demo = continuum_robot_demo.forward_controller_demo:main",
+            "softjtc_demo = continuum_robot_demo.softjtc_demo:main",
+            "gamepad_controller = continuum_robot_demo.gamepad_controller:main",
         ],
     },
 )

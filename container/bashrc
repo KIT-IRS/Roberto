@@ -1,4 +1,4 @@
-source /opt/ros/jazzy/setup.bash
+source "/opt/ros/${ROS_DISTRO:-jazzy}/setup.bash"
 
 alias rosbuild='colcon build --symlink-install'
 alias rossetup='cd /root/ws/ && source install/local_setup.bash'
